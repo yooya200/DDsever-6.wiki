@@ -32,6 +32,8 @@
 
 ## 검색
 
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/3.png)
+
 1. 필터 텍스트박스를 클릭하거나 Ctrl+F 키를 통해 필터 입력할 수 있다
 1. 텍스트박스 이외 영역에 마우스 클릭 혹은 ESC, 엔터 키를 통해 필터 입력을 마칠 수 있다
 1. 대소문자를 구분하지 않는다
