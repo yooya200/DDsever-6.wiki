@@ -29,3 +29,5 @@
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/1.png)
 
 각 요소의 세부 기능은 아래와 같다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/2.png)
