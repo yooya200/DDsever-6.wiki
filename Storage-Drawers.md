@@ -24,9 +24,9 @@
 * 보관하려는 갯수, 배치공간에 따라 필요한것을 선택하여 사용할 수 있다
 * 조합시 반블럭을 사용하면 Half Drawers 가 된다<br>보관가능한 개수가 절반이 된다
 
-1종류 : XXX Drawers 1x1 -> 각 종류 별 32 스택 (32x64)<br>
-2종류 : XXX Drawers 1x2 -> 각 종류 별 16 스택 (16x64)<br>
-4종류 : XXX Drawers 2x2 -> 각 종류 별 08 스택 (08x64)
+1종류 : XXX Drawers 1x1 -> 각 종류 별 32 스택 (32x64 = 2,048개)<br>
+2종류 : XXX Drawers 1x2 -> 각 종류 별 16 스택 (16x64 = 1,024개)<br>
+4종류 : XXX Drawers 2x2 -> 각 종류 별 08 스택 (08x64 = 512개)
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/1.png)
 
