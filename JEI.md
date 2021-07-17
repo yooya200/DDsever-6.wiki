@@ -26,10 +26,6 @@
 
 마인크래프트 기본아이템/모드로 추가된 아이템을 포함하여 모든 아이템/블럭이 표시된다
 
-
-
-
-
-
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/1.png)
 
 각 요소의 세부 기능은 아래와 같다
