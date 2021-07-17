@@ -31,4 +31,6 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/1.png)
 
+서랍에 아이템이 보관되어 있으면 각 칸에 아이템 아이콘이 표시된다
 
+서랍을 바라보면 각 칸에 보관중인 아이템 개수가 표시된다
