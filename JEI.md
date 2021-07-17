@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/0.png)
+
 # 개요
 
 아이템 입수 방법/제작법 및 사용 방법을 확인할 수 있다
