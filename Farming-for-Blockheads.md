@@ -20,6 +20,8 @@
 
 # 1. 마켓
 
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/8.png)
+
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/2.png)
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/1.png)
@@ -67,6 +69,8 @@
 * 경작지에 각 비료를 사용했을 때 모습
 
 # 3. 닭 둥지
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/9.png)
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/7.png)
 
