@@ -10,12 +10,17 @@
 
 # 목차
 
-1. 개요
-1. 업그레이드
-1. 열쇠
-1. 압축 서랍
-1. 컨트롤러
-1. 번외 1 - 타 모드와 연동
+[[1. 개요|Storage Drawers#1 개요]]
+
+[[2. 업그레이드|Storage Drawers#2 업그레이드]]
+
+[[3. 열쇠|Storage Drawers#3 열쇠]]
+
+[[4. 압축 서랍|Storage Drawers#4 압축 서랍]]
+
+[[5. 컨트롤러|Storage Drawers#5 컨트롤러]]
+
+[[6. 번외 1 - 타 모드와 연동|Storage Drawers#6. 번외 1 - 타 모드와 연동]]
 
 # 1. 개요
 
