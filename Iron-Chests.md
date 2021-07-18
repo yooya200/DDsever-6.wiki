@@ -11,8 +11,21 @@
 # 목차
 
 
-# 개요
+# 상자 종류
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/1.png)
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/2.png)
+
+* 흙 상자는 흙만 1스택 보관할 수 있다
+* 은 상자는 은 주괴를 사용하는 모드가 없어서 사용할 수 없다
+
+# 조합법
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/3.png)
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/4.png)
+
+* 조합, 업그레이드 아이템을 사용하여 기존 상자에서 1~2단계씩 업그레이드할 수 있다
+* 업그레이드 아이템을 상자에 사용하면, 상자를 부수지 않고 업그레이드할 수 있다
+* 대신, 재료가 조금 더 비싸다
