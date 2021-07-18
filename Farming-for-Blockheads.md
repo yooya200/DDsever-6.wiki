@@ -43,6 +43,30 @@
 
 # 2. 비료
 
+* 경작지에 비료 아이템을 사용할 수 있다
+* 비료의 종류는 아래와 같다
+* 한 경작지에 수확량 증가, 성장 속도 증가를 동시에 사용할 수 없다
+* 노란색 비료는 다른 두 비료와 동시에 사용 가능
+* 섬세한 손길로 캐도 흙으로 나온다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/3.png)
+
+* 수확량 증가
+* 무조건 증가하는 것은 아니고, 수확량 범위의 최대치로 수확되는 것으로 추정
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/4.png)
+
+* 성장 속도 증가
+* 구체적인 속도 명시되지 않음
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/5.png)
+
+* 경작지를 밟아도 흙으로 되돌아 가지 않음
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/6.png)
+
+* 경작지에 각 비료를 사용했을 때 모습
+
 # 3. 닭 둥지
 
 # 4. 동물 먹이통
