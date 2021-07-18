@@ -12,4 +12,4 @@
 
 # 목차
 
-[[Tinkers Construct 개요]]
+[[Tinkers Construct - 개요]]
