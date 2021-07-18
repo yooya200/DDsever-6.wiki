@@ -14,4 +14,4 @@
 
 # 목차
 
-[[Tinkers Construct : Tinker Station]]
+[[Tinkers Construct : 시작]]
