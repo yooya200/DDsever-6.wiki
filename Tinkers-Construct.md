@@ -10,6 +10,8 @@
 1. 내구도가 0 이 되어도 파괴되지 않음
 1. 하나의 도구가 여러 역할을 수행함 (e.g. 도끼/삽)
 
+1.16.5 버전 Tinkers Construct 3 는 알파 버전으로 업데이트 되면서 기능이 추가/변경될 수 있습니다
+
 # 목차
 
-[[Tinkers Construct - 개요]]
+[[Tinkers Construct : Tinker Station]]
