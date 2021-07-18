@@ -14,7 +14,7 @@
 
 [[2. 업그레이드|Iron Chests#2 조합법]]
 
-# 1. 상자 종류
+# 1. 개요
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/1.png)
 
@@ -22,6 +22,10 @@
 
 * 흙 상자는 흙만 1스택 보관할 수 있다
 * 은 상자는 은 주괴를 사용하는 모드가 없어서 사용할 수 없다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/5.png)
+
+* 다이아/크리스탈/흑요석 상자 크기
 
 # 2. 조합법
 
