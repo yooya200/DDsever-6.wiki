@@ -126,7 +126,6 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/10.png)
 
-
 # 3. 열쇠
 
 * 아이템 잠금
