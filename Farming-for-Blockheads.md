@@ -12,6 +12,14 @@
 
 [[1. 마켓|Farming for Blockheads#1 마켓]]
 
+[[2. 비료|Farming for Blockheads#2 비료]]
+
+[[3. 닭 둥지|Farming for Blockheads#3 닭 둥지]]
+
+[[4. 동물 먹이통|Farming for Blockheads#4 동물 먹이통]]
+
+# 1. 마켓
+
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/2.png)
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/1.png)
@@ -31,14 +39,6 @@
 1. 선택된 아이템을 거래할 수 있다
 <br>아이템 1개당 가격이 표시된다, 주민 거래와 동일
 <br>거래 갯수에 제한이 없다
-
-[[2. 비료|Farming for Blockheads#2 비료]]
-
-[[3. 닭 둥지|Farming for Blockheads#3 닭 둥지]]
-
-[[4. 동물 먹이통|Farming for Blockheads#4 동물 먹이통]]
-
-# 1. 마켓
 
 # 2. 비료
 
