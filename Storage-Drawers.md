@@ -98,8 +98,13 @@
 * Min : 아이템이 가장 적은 칸을 기준으로 출력한다
 * Max : 아이템이 가장 많은 칸을 기준으로 출력한다
 
+### 5. 발광
 
-1. 발광
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/8.png)
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/9.png)
+
+* 아이템 아이콘이 밝기에 영향을 받지 않는다
 
 # 3. 열쇠
 
