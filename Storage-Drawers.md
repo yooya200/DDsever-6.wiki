@@ -84,8 +84,8 @@
 
 * 보관 개수 제한 대비 현재 보과 개수에 비례하여 레드스톤을 출력한다
 * 비교기와 같은 용도로 사용할 수 있다
-* 1개 : 레드스톤 세기 1
-* 최대 : 레드스톤 세기 15
+* 1개 보관시 : 레드스톤 세기 1
+* 최대 보관시 : 레드스톤 세기 15
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/6.png)
 
