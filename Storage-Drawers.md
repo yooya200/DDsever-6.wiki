@@ -75,8 +75,30 @@
 * 초과된 아이템은 보관되지 않고 삭제된다
 * 농장/자동화 설비에서 아이템이 넘치지 않게 하는 용도로 사용할 수 있다
 
-1. 변환
-1. 레드스톤
+###. 레드스톤
+
+* 기능에 따라 총 3종류 업그레이드가 존재한다
+* 레드스톤 업그레이드는 하나만 설치할 수 있다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/5.png)
+
+* 보관 개수 제한 대비 현재 보과 개수에 비례하여 레드스톤을 출력한다
+* 비교기와 같은 용도로 사용할 수 있다
+* 1개 : 레드스톤 세기 1
+* 최대 : 레드스톤 세기 15
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/6.png)
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/7.png)
+
+* 레드스톤 업그레이드와 기능은 동일하다
+* 출력을 결정할 칸을 선택하는 방법에 차이가 있다
+* 칸을 선택하기 때문에 1x1 에서는 레드스톤 업그레이드와 기능이 동일함
+* 1x2, 2x2 와 같이 칸이 나누어진 서랍에서 의미가 있다
+* Max : 아이템이 가장 많은 칸을 기준으로 출력한다
+* Min : 아이템이 가장 적은 칸을 기준으로 출력한다
+
+
 1. 발광
 
 # 3. 열쇠
