@@ -1,6 +1,8 @@
 # 목차
 
-[[Tinkers Construct : 시작|#1 도구 제작 관련 아이템/블럭 소개]]
+[[1. 도구 제작 관련 아이템/블럭 소개|Tinkers Construct-:-시작#1 도구 제작 관련 아이템블럭 소개]]
+
+[[2. 도구 만들어 보기|Tinkers Construct-:-시작#2. 도구 만들어 보기]]
 
 # 1. 도구 제작 관련 아이템/블럭 소개
 
@@ -50,7 +52,7 @@ Material Value : 올린 재료 개수<br>
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/TinkerStation3.png)
 
-* Tinker Station 은 도구를 제작/수리/변경할 수 있다
+* Tinker Station 은 1티어 도구를 제작/수리/변경할 수 있다
 
 1. 작업을 선택할 수 있다<br>
 수리/변경 및 만드려는 도구를 선택한다
@@ -58,3 +60,5 @@ Material Value : 올린 재료 개수<br>
 1. 도구 및 부품, 재료를 올릴 수 있다
 1. 작업된 도구를 가져갈 수 있다
 1. 도구의 설명 및 특성을 표시한다
+
+# 2. 도구 만들어 보기
