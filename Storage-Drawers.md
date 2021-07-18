@@ -128,8 +128,24 @@
 
 # 3. 열쇠
 
-* 아이템 잠금
-* 갯수 표시
+* 서랍에 우클릭하여 사용할 수 있다
+* 사용할 때 마다 기능을 활성화/비활성화 한다
+* 한 서랍에 여러 열쇠를 사용할 수 있다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/11.png)
+
+* 서랍의 아이템을 잠글 수 있다
+* 칸의 모든 아이템을 빼내도, 해당 아이템이 0 개로 표시된다
+* 농장/자동화 설비에서 해당 칸에 다른 아이템이 섞이는 것을 막는 용도로 사용할 수 있다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/12.png)
+
+* 칸에 보관된 개수를 표시한다
+* 발광 업그레이드가 설치되어 있다면, 개수도 밝기에 영향을 받지 않는다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/13.png)
+
+* 기능이 활성화 되어 있다면 서랍에 아이콘/숫자가 표시된다
 
 # 4. 압축 서랍
 
