@@ -54,6 +54,7 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/2.png)
 
+* 중복 설치 가능
 * 서랍의 기본 보관 갯수에 비례하여 증가한다
 * 여러개 설치되어 있으면 배수를 모두 합쳐서 최종 갯수 제한을 계산한다
 * x32 가 3개 설치되어 있는 경우, x96 효과
@@ -62,6 +63,7 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/3.png)
 
+* 중복 설치 불가
 * 갯수 제한을 64개 (1스택) 로 변경한다
 * 의도적으로 적은 양을 보관해야 하는 경우 사용한다
 * e.g. 제작 중간 단계에 사용할 임시 재료를 미리 만들어 두는 경우
@@ -71,12 +73,14 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/4.png)
 
+* 중복 설치 불가
 * 서랍이 가득차도 아이템을 계속 넣을 수 있다
 * 초과된 아이템은 보관되지 않고 삭제된다
 * 농장/자동화 설비에서 아이템이 넘치지 않게 하는 용도로 사용할 수 있다
 
 ### 4. 레드스톤
 
+* 중복 설치 불가
 * 기능에 따라 총 3종류 업그레이드가 존재한다
 * 레드스톤 업그레이드는 하나만 설치할 수 있다
 
@@ -91,6 +95,7 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/7.png)
 
+* 중복 설치 불가
 * 레드스톤 업그레이드와 기능은 동일하다
 * 출력을 결정할 칸을 선택하는 방법에 차이가 있다
 * 칸을 선택하기 때문에 1x1 에서는 레드스톤 업그레이드와 기능이 동일함
@@ -104,7 +109,18 @@
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/9.png)
 
+* 중복 설치 불가
 * 아이템 아이콘이 밝기에 영향을 받지 않는다
+
+### 업그레이드 설치/관리
+
+* 업그레이드는 서랍 당 7개 까지 설치 할 수 있다
+* 업그레이드 아이템을 들고 서랍에 우클릭하여 설치할 수 있다
+* 맨손으로 상자를 Shift+우클릭하면 서랍 관리 GUI 가 표시된다
+* Upgrades 칸에서 직접 업그레이드 아이템을 넣거나 빼서, 업그레이드를 관리할 수 있다
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/10.png)
+
 
 # 3. 열쇠
 
