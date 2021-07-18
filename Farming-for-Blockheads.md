@@ -16,8 +16,6 @@
 
 [[3. 닭 둥지|Farming for Blockheads#3 닭 둥지]]
 
-[[4. 동물 먹이통|Farming for Blockheads#4 동물 먹이통]]
-
 # 1. 마켓
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/8.png)
@@ -76,5 +74,4 @@
 
 * 근처의 닭이 낳은 달걀은 둥지로 이동한다
 * 둥지를 우클릭하여 달걀을 꺼낼 수 있다
-
-# 4. 동물 먹이통
+* 아래에 호퍼를 배치하여 달걀을 꺼낼 수 있다
