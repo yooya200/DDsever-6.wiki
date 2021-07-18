@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/0.png)
+![](https://ac.namu.la/20210717/1d019a561a712c11ce7a8dd403b1128fe6d61596a5fd2d4bbab344d63cced163.jpg)
 
 출처 : https://www.curseforge.com/minecraft/mc-mods/jei
 
