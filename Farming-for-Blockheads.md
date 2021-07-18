@@ -12,6 +12,8 @@
 
 [[1. 마켓|Farming for Blockheads#1 마켓]]
 
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/1.png)
+
 [[2. 비료|Farming for Blockheads#2 비료]]
 
 [[3. 닭 둥지|Farming for Blockheads#3 닭 둥지]]
