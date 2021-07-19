@@ -14,4 +14,4 @@
 
 # 목차
 
-[[Tinkers Construct : 시작]]
+[[1. 도구 제작 관련 아이템 블럭 소개|Tinkers Construct : 도구 제작 관련 아이템 블럭 소개]]
