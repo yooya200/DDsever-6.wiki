@@ -1,12 +1,12 @@
 # Tinker Station 이용
 
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/MyFirstRepair0.png)
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/MyFIrstRepair0.png)
 
 1. Tinker Station 에서 수리를 선택한다
 1. 도구와 도구의 **머리 부품**을 만들 때 사용했던 재료를 올린다
 1. 부품을 가져가면 내구도가 수리된다
 
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/MyFirstRepair1.png)
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/MyFIrstRepair1.png)
 
 * 재료를 여러개 올려 한번에 수리할 수 있다
 
