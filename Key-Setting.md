@@ -2,9 +2,10 @@
 
 <br>
 
-# WallJump
+# Wall-Jump!
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/636637179101706827.png) 
+https://www.curseforge.com/minecraft/mc-mods/wall-jump
 
 * 이중점프 : 공중에 체공중 Space
 
@@ -12,15 +13,19 @@
 
 * 매달린상태에서 보고있는방향으로 점프 : 갈 방향의 방향키를 누른상태로 누르고있던 Shift 떼기
 
-# CarryOn
+
+# Carry On
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/636380307126307812.png) 
+https://www.curseforge.com/minecraft/mc-mods/carry-on
 
 * 상자, 화로 등의 블록 / 동물 들기 : Shift + 마우스 우클릭 (본인의 왼손과 오른손이 비어있을때만 들수있음)
+
 
 # JourneyMap
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/635421614078544069.png) 
+https://www.curseforge.com/minecraft/mc-mods/journeymap
 
 * 경유지(웨이포인트) 생성 : B
 
@@ -38,9 +43,10 @@
 * 시점 확대 : `
 
 
-# More Overlays
+# More Overlays Updated
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/637284767664087511.png) 
+https://www.curseforge.com/minecraft/mc-mods/more-overlays-updated
 
 * 밝기 7 이하인곳 표시 On / Off : F7
 
