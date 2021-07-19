@@ -24,3 +24,12 @@
 
 [[4. 인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
 
+[[5. 인게임 가이드북|Tinkers Construct : 멜터]]
+
+[[6. 인게임 가이드북|Tinkers Construct : 제련소]]
+
+[[7. 인게임 가이드북|Tinkers Construct : 팅커스 모루]]
+
+[[8. 작은 도구란|Tinkers Construct : 큰 도구란]]
+
+[[9. 작은 도구란|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
