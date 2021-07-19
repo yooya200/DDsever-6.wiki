@@ -15,3 +15,5 @@
 # 목차
 
 [[1. 도구 제작 아이템 및 블럭|Tinkers Construct : 도구 제작 아이템 및 블럭]]
+
+[[2. 첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
