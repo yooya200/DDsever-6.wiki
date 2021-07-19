@@ -7,14 +7,14 @@
 1. 부품을 만든다
 1. 도구를 만든다
 
-# 2. 부품 확인
+# 1. 부품 확인
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/MyFirstTool0.png)
 
 1. Tinker Station 에서 만들고 싶은 부품을 선택한다
 2. 필요한 부품을 확인한다
 
-# 3. 부품 만들기
+# 2. 부품 만들기
 
 ## 1. 머리
 
