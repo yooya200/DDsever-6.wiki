@@ -1,5 +1,7 @@
 이곳의 모든항목은 사용자가 키설정에서 커스텀가능함
 
+<br>
+
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/636637179101706827.png) WallJump
 
 이중점프 : 공중에 체공중 Space
