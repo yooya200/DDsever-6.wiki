@@ -1,6 +1,4 @@
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/0.png)
-
-출처 : https://www.curseforge.com/minecraft/mc-mods/iron-chests
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/0.png) https://www.curseforge.com/minecraft/mc-mods/iron-chests
 
 # 주요 특징
 
