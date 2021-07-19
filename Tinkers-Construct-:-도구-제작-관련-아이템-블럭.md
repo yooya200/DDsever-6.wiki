@@ -1,10 +1,10 @@
 # 목차
 
-[[1. Crafting Station|#1 Crafting Station]]
+[[1. Crafting Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#1 Crafting Station]]
 
-[[2. Part Builder|#2 Part Builder]]
+[[2. Part Builder|Tinkers Construct : 도구 제작 관련 아이템 블럭#2 Part Builder]]
 
-[[3. Tinker Station|#3 Tinker Station]]
+[[3. Tinker Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#3 Tinker Station]]
 
 
 # 1. Crafting Station
