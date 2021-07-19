@@ -14,26 +14,33 @@
 
 # 목차
 
-[[01. 도구 제작 아이템 및 블럭|Tinkers Construct : 도구 제작 아이템 및 블럭]]
+1. [[도구 제작 아이템 및 블럭|Tinkers Construct : 도구 제작 아이템 및 블럭]]
 
-[[02. 첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
+1. [[첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
 
-[[03. 도구 수리하기|Tinkers Construct : 도구 수리하기]]
+1. [[도구 수리하기|Tinkers Construct : 도구 수리하기]]
 
-[[03. 작은 도구란|Tinkers Construct : 작은 도구란]]
+1. [[작은 도구란|Tinkers Construct : 작은 도구란]]
 
-[[04. 인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
+1. [[인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
 
-[[05. 멜터|Tinkers Construct : 멜터]]
+1. [[멜터|Tinkers Construct : 멜터]]
 
-[[06. 제련소|Tinkers Construct : 제련소]]
+1. [[도구 부품 교체|Tinkers Construct : 도구 부품 교체]]
 
-[[07. 팅커스 모루|Tinkers Construct : 팅커스 모루]]
+1. [[합금|Tinkers Construct : 합금]]
 
-[[08. 큰 도구란|Tinkers Construct : 큰 도구란]]
+1. [[팅커 모루|Tinkers Construct : 팅커 모루]]
 
-[[09. 도구 업그레이드 / 능력 부여|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
+1. [[큰 도구란|Tinkers Construct : 큰 도구란]]
 
-[[10. 재료 종류/특성|Tinkers Construct : 재료 종류/특성]]
+1. [[도구 업그레이드 / 능력 부여|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
 
-[[번외 1. 슬라임 도구|Tinkers Construct : 슬라임 도구]]
+1. [[재료 종류/특성|Tinkers Construct : 재료 종류/특성]]
+
+1. [[제련소|Tinkers Construct : 제련소]]
+
+
+# 번외
+
+1. [[슬라임 도구|Tinkers Construct : 슬라임 도구]]
