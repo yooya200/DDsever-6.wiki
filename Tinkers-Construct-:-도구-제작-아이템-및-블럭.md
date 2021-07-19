@@ -1,6 +1,6 @@
 # 목차
 
-[[1. Crafting Station|Tinkers Construct : 도구 제작 아이템 및 블럭#1 Pattern]]
+[[1. Pattern|Tinkers Construct : 도구 제작 아이템 및 블럭#1 Pattern]]
 
 [[2. Crafting Station|Tinkers Construct : 도구 제작 아이템 및 블럭#2 Crafting Station]]
 
