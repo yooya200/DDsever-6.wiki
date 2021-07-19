@@ -10,7 +10,7 @@
 
 1. [[개요|Iron Chests#1 상자 종류]]
 
-1. [[조합법/업그레이드|Iron Chests#2 조합법]]
+1. [[조합법/업그레이드|Iron Chests#2 조합법/업그레이드]]
 
 # 1. 개요
 
@@ -25,7 +25,7 @@
 
 * 다이아/크리스탈/흑요석 상자 크기
 
-# 2. 조합법
+# 2. 조합법/업그레이드
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Iron%20Chests/3.png)
 
