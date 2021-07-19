@@ -62,7 +62,7 @@ Material Value : 올린 재료 개수<br>
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/TinkerStation3.png)
 
-* Tinker Station 은 1티어 도구를 제작/수리/변경할 수 있다
+* Tinker Station 은 1티어, 작은 도구를 제작/수리/변경할 수 있다
 
 1. 작업을 선택할 수 있다<br>
 수리/변경 및 만드려는 도구를 선택한다
