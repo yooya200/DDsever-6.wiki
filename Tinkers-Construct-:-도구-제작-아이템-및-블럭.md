@@ -8,6 +8,12 @@
 
 [[4. Tinker Station|Tinkers Construct : 도구 제작 아이템 및 블럭#4 Tinker Station]]
 
+# 1. Pattern
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/Pattern.png)
+
+* 도구 제작에 사용하는 블럭 제작시 사용한다
+* 아래에 설명할 Part Builder 에서 도구의 부품을 만들 때 사용한다
 
 # 2. Crafting Station
 
@@ -42,8 +48,7 @@
 2. 부품의 재료를 올려 놓는 칸이다
 3. 만드려는 부품의 종류를 선택할 수 있다<br>
 도구마다 요구하는 부품의 종류가 다르다
-4. 부품을 가져갈 수 있다<br>
-패턴에서 요구하는 개수만큼 재료를 사용한다
+4. Pattern, 재료를 사용하여 부품을 가져갈 수 있다
 5. 재료의 특성, 소모 재료 개수를 표시한다<br>
 Pattern Cost : 소모 재료 개수<br>
 Material Value : 올린 재료 개수<br>
