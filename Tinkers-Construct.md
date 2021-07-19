@@ -19,3 +19,6 @@
 [[2. 첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
 
 [[3. 도구 수리하기|Tinkers Construct : 도구 수리하기]]
+
+[[3. 작은 도구란|Tinkers Construct : 작은 도구란]]
+
