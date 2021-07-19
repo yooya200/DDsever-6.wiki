@@ -1,1 +1,44 @@
-![](https://media.forgecdn.net/avatars/thumbnails/156/75/64/64/636637179101706827.png)
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/636637179101706827.png) WallJump
+
+이중점프 : 공중에 체공중 Space
+
+벽에 매달리기 : 공중에 체공중이면서 벽에 붙어있는상태로 Shift
+
+매달린상태에서 보고있는방향으로 점프 : 갈 방향의 방향키를 누른상태로 누르고있던 Shift 떼기
+
+<br>
+
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/636380307126307812.png) CarryOn
+
+상자, 화로 등의 블록 / 동물 들기 : Shift + 마우스 우클릭 (본인의 왼손과 오른손이 비어있을때만 들수있음)
+
+<br>
+
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/635421614078544069.png) JourneyMap
+
+경유지(웨이포인트) 생성 : B
+
+경유지(웨이포인트) 목록 : M
+
+전체화면 지도 : J
+
+(경유지목록 혹은 전체화면지도의 하단에 JourneyMap을 설정할수있는 설정탭 버튼이 있음)
+
+지도 종류바꾸기 : [
+
+지도 확대 : =
+
+지도 축소 : -
+
+시점 확대 : `
+
+
+<br>
+
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Key%20Setting/637284767664087511.png) More Overlays
+
+밝기 7 이하인곳 표시 On / Off : F7
+
+청크 바운더리 : F9
