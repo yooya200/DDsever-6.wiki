@@ -22,3 +22,5 @@
 
 [[3. 작은 도구란|Tinkers Construct : 작은 도구란]]
 
+[[4. 인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
+
