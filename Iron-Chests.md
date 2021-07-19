@@ -8,9 +8,9 @@
 
 # 목차
 
-[[1. 개요|Iron Chests#1 상자 종류]]
+1. [[개요|Iron Chests#1 상자 종류]]
 
-[[2. 업그레이드|Iron Chests#2 조합법]]
+1. [[조합법|Iron Chests#2 조합법]]
 
 # 1. 개요
 
