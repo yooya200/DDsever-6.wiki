@@ -2,6 +2,8 @@
 
 [[1. 도구 제작 관련 아이템 블럭 소개|Tinkers Construct : 시작#1 도구 제작 관련 아이템 블럭 소개]]
 
+[[2. 첫 도구 만들기|Tinkers Construct : 시작#2 첫 도구 만들기]]
+
 # 1. 도구 제작 관련 아이템 블럭 소개
 
 ## 1. Crafting Station
