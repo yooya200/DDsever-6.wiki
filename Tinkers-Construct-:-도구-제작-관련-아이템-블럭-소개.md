@@ -1,12 +1,6 @@
 # 목차
 
-[[1. 도구 제작 관련 아이템/블럭 소개|Tinkers Construct-:-시작#1 도구 제작 관련 아이템블럭 소개]]
-
-[[2. 도구 만들어 보기|Tinkers Construct-:-시작#2 도구 만들어 보기]]
-
-# 1. 도구 제작 관련 아이템/블럭 소개
-
-## Crafting Station
+# 1. Crafting Station
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/CratingStation.png)
 
@@ -23,7 +17,7 @@
 3. 옆에 연결된 도구 제작 관련 블럭이 있다면, GUI 위쪽에 탭으로 표시한다<br>
 창을 닫지않고 다른 블럭의 작업을 할 수 있다
 
-## Part Builder
+# 2. Part Builder
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/PartBuilder.png)
 
@@ -44,7 +38,7 @@ Pattern Cost : 소모 재료 개수<br>
 Material Value : 올린 재료 개수<br>
 그 아래로 해당 재료의 특성을 표시한다
 
-## Tinker Station
+# 3. Tinker Station
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/TinkerStation.png)
 
@@ -60,5 +54,3 @@ Material Value : 올린 재료 개수<br>
 1. 도구 및 부품, 재료를 올릴 수 있다
 1. 작업된 도구를 가져갈 수 있다
 1. 도구의 설명 및 특성을 표시한다
-
-# 2. 도구 만들어 보기
