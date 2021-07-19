@@ -1,13 +1,15 @@
 # 목차
 
-[[1. Crafting Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#1 Crafting Station]]
+[[1. Crafting Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#1 Pattern]]
 
-[[2. Part Builder|Tinkers Construct : 도구 제작 관련 아이템 블럭#2 Part Builder]]
+[[2. Crafting Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#2 Crafting Station]]
 
-[[3. Tinker Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#3 Tinker Station]]
+[[3. Part Builder|Tinkers Construct : 도구 제작 관련 아이템 블럭#3 Part Builder]]
+
+[[4. Tinker Station|Tinkers Construct : 도구 제작 관련 아이템 블럭#4 Tinker Station]]
 
 
-# 1. Crafting Station
+# 2. Crafting Station
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/CratingStation.png)
 
@@ -24,7 +26,7 @@
 3. 옆에 연결된 도구 제작 관련 블럭이 있다면, GUI 위쪽에 탭으로 표시한다<br>
 창을 닫지않고 다른 블럭의 작업을 할 수 있다
 
-# 2. Part Builder
+# 3. Part Builder
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/PartBuilder.png)
 
@@ -47,7 +49,7 @@ Pattern Cost : 소모 재료 개수<br>
 Material Value : 올린 재료 개수<br>
 그 아래로 해당 재료의 특성을 표시한다
 
-# 3. Tinker Station
+# 4. Tinker Station
 
 ![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Tinkers%20Construct/%EC%8B%9C%EC%9E%91/TinkerStation.png)
 
