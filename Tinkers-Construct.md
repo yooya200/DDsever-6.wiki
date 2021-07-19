@@ -30,6 +30,8 @@
 
 1. [[멜터|Tinkers Construct : 멜터]]
 
+1. [[도구 부품 교체|Tinkers Construct : 2티어 이상 부품 만들기]]
+
 1. [[도구 부품 교체|Tinkers Construct : 도구 부품 교체]]
 
 1. [[합금|Tinkers Construct : 합금]]
