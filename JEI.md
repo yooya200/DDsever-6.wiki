@@ -1,6 +1,4 @@
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/0.png)
-
-출처 : https://www.curseforge.com/minecraft/mc-mods/jei
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/JEI/0.png) https://www.curseforge.com/minecraft/mc-mods/jei
 
 # 주요 특징
 
