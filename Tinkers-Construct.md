@@ -14,22 +14,26 @@
 
 # 목차
 
-[[1. 도구 제작 아이템 및 블럭|Tinkers Construct : 도구 제작 아이템 및 블럭]]
+[[01. 도구 제작 아이템 및 블럭|Tinkers Construct : 도구 제작 아이템 및 블럭]]
 
-[[2. 첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
+[[02. 첫 도구 만들기|Tinkers Construct : 첫 도구 만들기]]
 
-[[3. 도구 수리하기|Tinkers Construct : 도구 수리하기]]
+[[03. 도구 수리하기|Tinkers Construct : 도구 수리하기]]
 
-[[3. 작은 도구란|Tinkers Construct : 작은 도구란]]
+[[03. 작은 도구란|Tinkers Construct : 작은 도구란]]
 
-[[4. 인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
+[[04. 인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
 
-[[5. 인게임 가이드북|Tinkers Construct : 멜터]]
+[[05. 멜터|Tinkers Construct : 멜터]]
 
-[[6. 인게임 가이드북|Tinkers Construct : 제련소]]
+[[06. 제련소|Tinkers Construct : 제련소]]
 
-[[7. 인게임 가이드북|Tinkers Construct : 팅커스 모루]]
+[[07. 팅커스 모루|Tinkers Construct : 팅커스 모루]]
 
-[[8. 작은 도구란|Tinkers Construct : 큰 도구란]]
+[[08. 큰 도구란|Tinkers Construct : 큰 도구란]]
 
-[[9. 작은 도구란|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
+[[09. 도구 업그레이드 / 능력 부여|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
+
+[[10. 재료 종류/특성|Tinkers Construct : 재료 종류/특성]]
+
+[[번외 1. 슬라임 도구|Tinkers Construct : 슬라임 도구]]
