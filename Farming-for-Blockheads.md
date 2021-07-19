@@ -8,11 +8,11 @@
 
 # 목차
 
-[[1. 마켓|Farming for Blockheads#1 마켓]]
+1. [[마켓|Farming for Blockheads#1 마켓]]
 
-[[2. 비료|Farming for Blockheads#2 비료]]
+1. [[비료|Farming for Blockheads#2 비료]]
 
-[[3. 닭 둥지|Farming for Blockheads#3 닭 둥지]]
+1. [[닭 둥지|Farming for Blockheads#3 닭 둥지]]
 
 # 1. 마켓
 
