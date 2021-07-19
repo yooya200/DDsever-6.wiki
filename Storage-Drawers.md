@@ -1,6 +1,4 @@
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/0.png)
-
-출처 : https://www.curseforge.com/minecraft/mc-mods/storage-drawers
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Storage%20Drawers/0.png) https://www.curseforge.com/minecraft/mc-mods/storage-drawers
 
 # 주요 특징
 
