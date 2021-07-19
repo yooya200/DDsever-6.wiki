@@ -1,6 +1,4 @@
-![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/0.png)
-
-출처 : https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads
+![](https://raw.githubusercontent.com/yooya200/DDsever-6/main/Farming%20for%20Blockheads/0.png) https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads
 
 # 주요 특징
 
