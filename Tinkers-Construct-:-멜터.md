@@ -106,3 +106,9 @@
 * 멜터 GUI에 남은 용암이 표시된다
 
 # 9. 광석 녹이기
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter16.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter17.png?raw=true)
+
+* 
