@@ -111,4 +111,83 @@
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter17.png?raw=true)
 
-* 
+* 좌측 3칸에 광석을 넣으면 녹기 시작한다
+* 녹은 금속은 우측 탱크에 표시된다
+* 멜터에는 한 번에 한 종류만 녹일 수 있다
+
+## 온도에 관하여
+
+* 광석을 녹이고, 합금하는데 요구하는 온도가 있다
+* 멜터/스멜터리가 해당 온도이상이어야 녹는다(합금된다)
+* 필요한 온도를 확인하려면, JEI를 사용하면 된다
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter18.png?raw=true)
+
+* 열원 블럭과 연료에 따라 온도가 다르다
+
+|블럭|연료|온도 'C|
+|:-:|:-:|-:|
+|히터|아무거나|800|
+|연료탱크|용암|1000|
+|연료탱크|타오른 피|1500|
+* 타오르는 피는 이후에 얻을 수 있다
+
+* 1000'C 가 필요한 경우, 히터에서는 녹일수 없다
+* **1티어 재료는 모두 히터로 녹일 수 있다**
+
+# 10. 주조 틀
+
+* 녹인 금속을 주조하려면 '주조 틀' 을 만들어야 한다
+* 주조 틀 종류
+|종류|재사용 여부|만드는 법|
+|:-:|:-:|:-:|
+|금|가능|주조|
+|모래|불가능|부품, 아이템으로 성형|
+
+## 모래 주조 틀 만들기
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter19.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter20.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter21.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter22.png?raw=true)
+
+1. 모래로 빈 모래 틀을 제작 한다
+1. 빈 모래 틀을 그을린 주조 탁자에 우클릭한다
+1. 빈 모래 틀에 '주조하고 싶은 부품과 같은 모양'의 부품을 우클릭 하여 해당 모양으로 성형한다
+1. 한번 더 우클릭 해서 부품을 빼낸다
+
+* 다시 우클릭하면 다시 빈 모래 틀로 되돌아간다
+* 주조 탁자를 부수면, 성형된 모래 주조 틀 아이템을 얻을 수 있다
+* 모래 주조 틀은 주조하면 사라진다
+
+## 금 주조 틀 만들기
+
+1. 주조 방법과 동일하다
+<br>주조 방법은 아래 내용을 참고한다
+
+1. 주조 탁자에 '주조하고 싶은 부품과 같은 모양' 의 부품을 우클릭한다
+1. 부품에 녹인 금을 붓는다
+
+* 금 주조틀은 재사용할 수 있다
+* '녹인 금'이 주괴 1개 분량 만큼 필요하다
+
+# 11. 주조하기
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter23.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter24.png?raw=true)
+
+1. 주조 탁자에 주조 틀 및 재료를 우클릭해서 올린다
+1. 탁자 위의 수도꼭지를 우클릭하면 틀 및 재료에 녹인 금속을 붓는다
+<br> 주조에 필요한 만큼 금속을 부어야한다
+1. 필요한 만큼 부었다면 자동으로 수도꼭지가 잠긴다
+1. 이후 시간이 지나면 금속이 굳는다
+1. 우클릭하여 꺼낼 수 있다
+
+# 12. 자동화
+
+1. 수도꼭지에 레드스톤 신호를 주면, 자동으로 금속을 붓는다
+1. 주조 탁자에 호퍼 혹은 파이프를 연결하면, 금속이 굳었을 때 자동으로 옮겨진다
