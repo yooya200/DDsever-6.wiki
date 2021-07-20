@@ -40,7 +40,7 @@ https://www.curseforge.com/minecraft/mc-mods/journeymap
 
 * 지도 축소 : -
 
-# Optifine
+# OptiFine
 
 ![](https://optifine.net/images/of16r.png) 
 https://optifine.net/home
@@ -55,4 +55,4 @@ https://www.curseforge.com/minecraft/mc-mods/more-overlays-updated
 
 * 밝기 7 이하인곳 표시 On / Off : F7
 
-* 청크 바운더리 : F9
+* 청크 영역 표시 On / Off : F9
