@@ -87,6 +87,6 @@
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide4.png?raw=true)
 
-* 모든 종류의 슬라임 볼을 사용하여 제작한다
+* 가이드 북 4개를 사용하여 제작한다
 * 모든 재료 목록을 볼 수 있다
 * 재료 연구용으로 사용한다
