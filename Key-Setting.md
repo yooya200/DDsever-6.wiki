@@ -40,6 +40,11 @@ https://www.curseforge.com/minecraft/mc-mods/journeymap
 
 * 지도 축소 : -
 
+# Optifine
+
+![](https://optifine.net/images/of16r.png) 
+https://optifine.net/home
+
 * 시점 확대 : `
 
 
