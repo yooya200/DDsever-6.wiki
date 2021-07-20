@@ -1,23 +1,25 @@
 # 목차
 
-[[1. Material and You|Tinkers Construct : 인게임 가이드 북#1 Material and You]]
+[[1. 개요|Tinkers Construct : 인게임 가이드 북#1 개요]]
 
-[[2. Puny Smelting|Tinkers Construct : 인게임 가이드 북#2 Puny Smelting]]
+[[2. Material and You|Tinkers Construct : 인게임 가이드 북#2 Material and You]]
 
-[[3. Tinker's Gadgetry|Tinkers Construct : 인게임 가이드 북#3 Tinker's Gadgetry]]
+[[3. Puny Smelting|Tinkers Construct : 인게임 가이드 북#3 Puny Smelting]]
 
-[[4. Mighty Smelting|Tinkers Construct : 인게임 가이드 북#4 Mighty Smelting]]
+[[4. Tinker's Gadgetry|Tinkers Construct : 인게임 가이드 북#4 Tinker's Gadgetry]]
 
-[[5. Encyclopedia of materials|Tinkers Construct : 인게임 가이드 북#5 Encyclopedia of materials]]
+[[5. Mighty Smelting|Tinkers Construct : 인게임 가이드 북#5 Mighty Smelting]]
+
+[[6. Encyclopedia of materials|Tinkers Construct : 인게임 가이드 북#6 Encyclopedia of materials]]
 
 
-# 개요
+# 1. 개요
 
 * 기능 소개, 재료 특성 등 모드에 필요한 내용이 적혀 있기 때문에
 * 진행하면서 한번씩 읽어보는 것을 권장한다
 * 각 가이드 북은 제작법이 있기 때문에, 분실시 언제든지 다시 제작 할 수 있다
 
-# 1. Material and You
+# 2. Material and You
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide0.png?raw=true)
 
@@ -30,7 +32,7 @@
 1. 도구 업그레이드 목록, 업그레이드 방법 (이후에 다룰 내용)
 1. 다음 가이드 북 예고
 
-# 2. Puny Smelting
+# 3. Puny Smelting
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide1.png?raw=true)
 
@@ -39,7 +41,7 @@
 * 2 티어 재료 목록을 볼 수 있다
 <br>이후 소개할, 멜터를 통해 녹일 수 있는 금속류를 말한다
 
-# 3. Tinker's Gadgetry
+# 4. Tinker's Gadgetry
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide2.png?raw=true)
 
@@ -48,7 +50,7 @@
 * 도구의 내구도를 강제로 깎는 법이 소개 되어 있다
 * 읽어 볼 필요는 없음
 
-# 4. Mighty Smelting
+# 5. Mighty Smelting
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide3.png?raw=true)
 
@@ -60,7 +62,7 @@
 2, 3티어 재료 소개
 <br>멜터/용광로에서 합금한 금속류를 말한다
 
-# 5. Encyclopedia of materials
+# 6. Encyclopedia of materials
 
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide4.png?raw=true)
 
