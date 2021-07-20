@@ -34,7 +34,7 @@
 # 4. 그을린 히터 혹은 그을린 연료 탱크 만들기
 
 * 열원 블럭은 둘 중 하나만 있으면 된다
-* 상황에 맞게 선택하면 된다
+* 양동이가 있고 용암 수급이 간단하다면 연료 탱크가 더 편리할 수 있다
 
 ## 그을린 히터
 
@@ -85,3 +85,24 @@
 
 * '그을린 히터' 자리에 '그을린 연료 탱크'를 설치할 수 있음
 
+# 8. 연료 공급
+
+## 그을린 히터
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter12.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter14.png?raw=true)
+
+* 히터를 우클릭하거나, 멜터를 우클릭하여 표시된 GUI에 연료를 넣을 수 있는 칸이 있다
+* 연료 칸에 태울 수 있는 연료를 넣는다
+
+## 그을린 연료 탱크
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter13.png?raw=true)
+
+![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter15.png?raw=true)
+
+* 연료 탱크에 용암 양동이를 우클릭하거나, 파이프를 연결하여 용암을 공급한다
+* 멜터 GUI에 남은 용암이 표시된다
+
+# 9. 광석 녹이기
