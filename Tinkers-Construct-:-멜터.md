@@ -14,9 +14,9 @@
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Melter/Melter1.png?raw=true)
 
 1. 모래, 점토, 자갈을 조합하여 Grout 로 만든다
-1. Grout 를 화로/용광로(마인크래프트)에 넣고 굽는다
+1. Grout 를 화로/용광로에 넣고 굽는다
 
-* 그을린 벽돌은 멜터/용광로(팅커스)와 부속 아이템/블럭을 만들 때 사용한다
+* 그을린 벽돌은 멜터/스멜터리와 부속 아이템/블럭을 만들 때 사용한다
 * 생각보다 많이 필요함
 
 
