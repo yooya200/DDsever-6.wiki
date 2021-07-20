@@ -10,7 +10,7 @@
 
 [[5. Mighty Smelting|Tinkers Construct : 인게임 가이드 북#5 Mighty Smelting]]
 
-[[6. Encyclopedia of materials|Tinkers Construct : 인게임 가이드 북#6 Encyclopedia of materials]]
+[[6. Encyclopedia of materials|Tinkers Construct : 인게임 가이드 북#6 Fantastic Foundry]]
 
 [[7. Encyclopedia of materials|Tinkers Construct : 인게임 가이드 북#7 Encyclopedia of materials]]
 
