@@ -1,11 +1,11 @@
 # 목차
 
 1. [[개요|Tinkers Construct : 멜터#1 개요]]
-1. [[그을린 벽돌 (Seared Brick) 만들기|Tinkers Construct : 멜터#2 그을린 벽돌 (Seared Brick) 만들기]]
+1. [[그을린 벽돌 (Seared Brick) 만들기|Tinkers Construct : 멜터#2 그을린 벽돌 Seared Brick 만들기]]
 1. [[그을린 멜터 만들기|Tinkers Construct : 멜터#3 그을린 멜터 만들기]]
 1. [[그을린 히터 혹은 그을린 연료 탱크 만들기|Tinkers Construct : 멜터#4 그을린 히터 혹은 그을린 연료 탱크 만들기]]
 1. [[그을린 수도꼭지|Tinkers Construct : 멜터#5 그을린 수도꼭지]]
-1. [[그을린 주조 탁자, 그을린 대야|Tinkers Construct : 멜터#6 그을린 주조 탁자, 그을린 대야]]
+1. [[그을린 주조 탁자, 그을린 대야|Tinkers Construct : 멜터#6 그을린 주조 탁자 그을린 대야]]
 1. [[멜터 설치|Tinkers Construct : 멜터#7 멜터 설치]]
 1. [[연료 공급|Tinkers Construct : 멜터#8 연료 공급]]
 1. [[광석 녹이기|Tinkers Construct : 멜터#9 광석 녹이기]]
