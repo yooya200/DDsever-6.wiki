@@ -1,5 +1,7 @@
+
 # 기본
 
+* [[목차|Home]]
 * [[키 설정|Key Setting]]
 * [[명령어|Commands]]
 * [[JEI|JEI]]
