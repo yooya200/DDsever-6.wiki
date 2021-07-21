@@ -13,6 +13,8 @@
 * 1.16.5 버전 Tinkers Construct 3 는 알파 버전임
 <br>추가되지 않은 기능이 많음
 
+* [한글 번역은 추가 예정](https://github.com/red1854th/TinkersConstruct/blob/1.16/src/main/resources/assets/tconstruct/lang/ko_kr.json)
+
 * [Tinkers Construct 3 로드맵](https://github.com/SlimeKnights/TinkersConstruct/wiki/Tinkers%27-Construct-3-Roadmap)
 
 # 목차
