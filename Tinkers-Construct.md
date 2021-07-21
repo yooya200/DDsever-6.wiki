@@ -27,7 +27,7 @@
 
 1. [[인게임 가이드북|Tinkers Construct : 인게임 가이드 북]]
 
-1. [[멜터|Tinkers Construct : 멜터]]
+1. [[멜터, 주조|Tinkers Construct : 멜터]]
 
 1. [[도구 부품 교체|Tinkers Construct : 도구 부품 교체]]
 
