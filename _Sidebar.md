@@ -1,6 +1,7 @@
 # 기본
 
-* [[Key Setting|Key Setting]]
+* [[키 설정|Key Setting]]
+* [[명령어|Commands]]
 * [[JEI|JEI]]
 
 # 아이템 저장
