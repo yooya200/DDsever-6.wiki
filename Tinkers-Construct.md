@@ -44,9 +44,6 @@
 
 1. [[재료 종류/특성|Tinkers Construct : 재료 종류/특성]]
 
-1. [[제련소|Tinkers Construct : 제련소]]
-
-
 # 번외
 
 1. [[슬라임 도구|Tinkers Construct : 슬라임 도구]]
