@@ -45,7 +45,7 @@
 <br>이후 소개할, 멜터를 통해 녹일 수 있는 금속류를 말한다
 
 1. 멜터 설명 / 만드는 법
-1. 도구 업그레이드 (이후에 다룰 내용)
+1. 도구 수정자 (이후에 다룰 내용)
 
 # 4. Tinker's Gadgetry
 
@@ -88,4 +88,4 @@
 ![](https://github.com/yooya200/DDsever-6/blob/main/Tinkers%20Construct/Guide/Guide4.png?raw=true)
 
 * 가이드 북 4개를 사용하여 제작한다
-* 모든 재료, 도구, 업그레이드, 능력을 볼 수 있다
+* 모든 재료, 도구, 수정자, 능력을 볼 수 있다
