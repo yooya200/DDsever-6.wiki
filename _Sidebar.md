@@ -1,21 +1,21 @@
-# [[목차|Home]]
+## [[목차|Home]]
 
-# 기본
+## 기본
 
 * [[키 설정|Key Setting]]
 * [[명령어|Commands]]
 * [[JEI|JEI]]
 
-# 아이템 저장
+## 아이템 저장
 
 * [[Iron Chests|Iron Chests]]
 * [[Storage Drawers|Storage Drawers]]
 
-# 농사
+## 농사
 
 * [[Farming for Blockheads|Farming for Blockheads]]
 
-# 기술
+## 기술
 
 * [[Tinkers Construct|Tinkers Construct]]
 * [[Mekanism|Mekanism]]
