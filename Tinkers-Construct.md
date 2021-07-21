@@ -40,7 +40,7 @@
 
 1. [[큰 도구란|Tinkers Construct : 큰 도구란]]
 
-1. [[도구 업그레이드 / 능력 부여|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
+1. [[도구 수정자|Tinkers Construct : 도구 업그레이드 / 능력 부여]]
 
 1. [[재료 종류/특성|Tinkers Construct : 재료 종류/특성]]
 
