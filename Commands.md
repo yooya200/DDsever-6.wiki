@@ -38,4 +38,4 @@
 # 별명이란
 
 * 명령어 대신 해당 명령어의 별명을 사용하여 입력해도 명령어가 동작한다
-* 셋홈 mine = sethome mine
+* /셋홈 mine = /sethome mine
