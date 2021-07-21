@@ -19,3 +19,4 @@
 
 * [[Tinkers Construct|Tinkers Construct]]
 * [[Mekanism|Mekanism]]
+* [[Indurstial Foregoing|Indurstial Foregoing]]
