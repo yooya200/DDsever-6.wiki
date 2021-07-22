@@ -11,6 +11,7 @@
 
 * [[Iron Chests|Iron Chests]]
 * [[Storage Drawers|Storage Drawers]]
+* [[Refined Storage|Refined Storage]]
 
 ## 농사
 
