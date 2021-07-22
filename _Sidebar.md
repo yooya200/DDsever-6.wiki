@@ -6,6 +6,7 @@
 * [[키 설정|Key Setting]]
 * [[명령어|Commands]]
 * [[JEI|JEI]]
+* [[카메라|Camera Mod]]
 
 ## 농사
 
